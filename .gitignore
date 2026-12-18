@@ -1,0 +1,35 @@
+# Virtual environment
+plankton_env/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset and cache
+data/
+.cache/
+
+# Model checkpoints
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Experiment artifacts
+runs/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db

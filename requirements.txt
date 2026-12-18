@@ -1,0 +1,23 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Deep Learning
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# Data Processing and Analysis
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+scikit-learn==1.10.0
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Dataset and Hugging Face
+datasets==5.2.0
+huggingface_hub==2.8.0
+
+# Utilities and Jupyter
+ipykernel==7.4.0
+tqdm==4.70.2
