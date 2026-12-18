@@ -21,3 +21,4 @@ huggingface_hub==2.8.0
 # Utilities and Jupyter
 ipykernel==7.4.0
 tqdm==4.70.2
+gdown==7.0.0
