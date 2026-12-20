@@ -33,3 +33,6 @@ runs/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Редактируемая версия отчёта
+*.docx
